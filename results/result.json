@@ -1,0 +1,17 @@
+{
+ "name": "vla4_ecot",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "below the mean action, repeated outputs equal",
+ "metric": "normalised action error, open loop (lower is better)",
+ "value": 0.341,
+ "chance": 0.7453,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.298,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 09:12",
+ "notes": "ECoT (Zawalski et al. 2024) on OpenVLA 7B: written plan, sub-task, move and object positions before the action tokens; weights Embodied-CoT/ecot-openvla-7b-bridge; 60 frames of 10 Bridge episodes; error per dimension [0.28, 0.27, 0.3, 0.33, 0.51, 0.43, 0.27], correlation [0.89, 0.9, 0.89, 0.85, 0.67, 0.79, 0.73]; peak VRAM 14.1 GiB; seed 777"
+}
